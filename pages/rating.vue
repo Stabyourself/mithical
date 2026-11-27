@@ -199,7 +199,7 @@
 }
 
 .rating-song {
-  color: var(--v-text-primary);
+  color: rgb(var(--v-theme-on-surface));
   display: flex;
   cursor: pointer;
 }
@@ -240,18 +240,19 @@
   }
 }
 
+// A grid rather than flex: the title column can never grow past the space
+// left over by the rating and chevron, whatever the browser thinks the
+// title's own width is (iOS 27 pushed them off the row)
 .rating-info {
-  flex-grow: 1;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+  flex: 1 1 0%;
   min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  grid-auto-columns: auto;
+  align-items: center;
   padding: 10px;
   gap: 10px;
-
-  > * {
-    flex-shrink: 0;
-  }
 }
 
 .rating-cover {
@@ -261,9 +262,8 @@
 }
 
 .rating-jacket {
-  height: 100%;
-  aspect-ratio: 1;
-  flex-shrink: 1;
+  width: 60px;
+  height: 60px;
 }
 
 .rating-level {
@@ -286,13 +286,10 @@
 }
 
 .rating-title {
-  flex: 1 1 0;
   min-width: 0;
   overflow-wrap: anywhere;
 
-  // at most 2 lines, so the title never gets taller than the jacket.
-  // Cut off with max-height instead of line-clamp: iOS 27's line-clamp
-  // (both -webkit-box and the standard one) hid the text and stretched the row
+  // at most 2 lines, so the title never gets taller than the jacket
   line-height: 20px;
   max-height: 40px;
   overflow: hidden;
