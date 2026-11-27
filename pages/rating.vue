@@ -44,9 +44,7 @@
 
                   <div class="rating-info">
                     <div class="rating-title">
-                      <span class="rating-title-text">
-                        {{ getTitle(sheet.song) }}
-                      </span>
+                      {{ getTitle(sheet.song) }}
                     </div>
 
                     <div class="rating-rating" v-if="sheet.rating">
@@ -292,24 +290,12 @@
   min-width: 0;
   overflow-wrap: anywhere;
 
-  // at most 2 lines, so the title never gets taller than the jacket
+  // at most 2 lines, so the title never gets taller than the jacket.
+  // Cut off with max-height instead of line-clamp: iOS 27's line-clamp
+  // (both -webkit-box and the standard one) hid the text and stretched the row
   line-height: 20px;
   max-height: 40px;
   overflow: hidden;
-}
-
-// the ellipsis after 2 lines
-.rating-title-text {
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-  overflow: hidden;
-
-  // the standard property clamps a regular block, no -webkit-box needed
-  @supports (line-clamp: 2) {
-    display: block;
-    line-clamp: 2;
-  }
 }
 
 .rating-max {
