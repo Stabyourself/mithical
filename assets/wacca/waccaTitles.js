@@ -7338,6 +7338,124 @@ const waccaTitles = [
       "上記楽曲の\r\nNORMAL / HARD / EXPERTで\r\nALL Marvelousを達成",
     acquisitionEnglish:
       "Clear the above songs on\r\nNORMAL/HARD/EXPERT\r\nwith ALL Marvelous."
+  },
+  {
+    id: 404152,
+    name: "Blessed",
+    acquisition:
+      "上記楽曲の\r\nNORMAL / HARD / EXPERTで\r\nALL Marvelousを達成",
+    acquisitionEnglish:
+      "Clear the above songs on\r\nNORMAL/HARD/EXPERT\r\nwith ALL Marvelous."
+  },
+  {
+    id: 404153,
+    name: "C & B",
+    acquisition:
+      "上記楽曲の\r\nNORMAL / HARD / EXPERTで\r\nALL Marvelousを達成",
+    acquisitionEnglish:
+      "Clear the above songs on\r\nNORMAL/HARD/EXPERT\r\nwith ALL Marvelous."
+  },
+  {
+    id: 404157,
+    name: "folern",
+    acquisition:
+      "上記楽曲の\r\nNORMAL / HARD / EXPERTで\r\nALL Marvelousを達成",
+    acquisitionEnglish:
+      "Clear the above songs on\r\nNORMAL/HARD/EXPERT\r\nwith ALL Marvelous."
+  },
+  {
+    id: 404158,
+    name: "Kattobi KEIKYU Rider",
+    acquisition:
+      "上記楽曲の\r\nNORMAL / HARD / EXPERTで\r\nALL Marvelousを達成",
+    acquisitionEnglish:
+      "Clear the above songs on\r\nNORMAL/HARD/EXPERT\r\nwith ALL Marvelous."
+  },
+  {
+    id: 404161,
+    name: "Lover's Trick",
+    acquisition:
+      "上記楽曲の\r\nNORMAL / HARD / EXPERTで\r\nALL Marvelousを達成",
+    acquisitionEnglish:
+      "Clear the above songs on\r\nNORMAL/HARD/EXPERT\r\nwith ALL Marvelous."
+  },
+  {
+    id: 404163,
+    name: "Technopolis 2085",
+    acquisition:
+      "上記楽曲の\r\nNORMAL / HARD / EXPERTで\r\nALL Marvelousを達成",
+    acquisitionEnglish:
+      "Clear the above songs on\r\nNORMAL/HARD/EXPERT\r\nwith ALL Marvelous."
+  },
+  {
+    id: 404164,
+    name: "Teriqma",
+    acquisition:
+      "上記楽曲の\r\nNORMAL / HARD / EXPERTで\r\nALL Marvelousを達成",
+    acquisitionEnglish:
+      "Clear the above songs on\r\nNORMAL/HARD/EXPERT\r\nwith ALL Marvelous."
+  },
+  {
+    id: 404165,
+    name: "The ether",
+    acquisition:
+      "上記楽曲の\r\nNORMAL / HARD / EXPERTで\r\nALL Marvelousを達成",
+    acquisitionEnglish:
+      "Clear the above songs on\r\nNORMAL/HARD/EXPERT\r\nwith ALL Marvelous."
+  },
+  {
+    id: 404168,
+    name: "Trrricksters!!",
+    acquisition:
+      "上記楽曲の\r\nNORMAL / HARD / EXPERTで\r\nALL Marvelousを達成",
+    acquisitionEnglish:
+      "Clear the above songs on\r\nNORMAL/HARD/EXPERT\r\nwith ALL Marvelous."
+  },
+  {
+    id: 404171,
+    name: "Yume no hajimari",
+    acquisition:
+      "上記楽曲の\r\nNORMAL / HARD / EXPERTで\r\nALL Marvelousを達成",
+    acquisitionEnglish:
+      "Clear the above songs on\r\nNORMAL/HARD/EXPERT\r\nwith ALL Marvelous."
+  },
+  {
+    id: 404173,
+    name: "ツクヨミステップ | Tsukuyomi Step",
+    acquisition:
+      "上記楽曲の\r\nNORMAL / HARD / EXPERTで\r\nALL Marvelousを達成",
+    acquisitionEnglish:
+      "Clear the above songs on\r\nNORMAL/HARD/EXPERT\r\nwith ALL Marvelous."
+  },
+  {
+    id: 404174,
+    name: "光線チューニング | Ray Tuning",
+    acquisition:
+      "上記楽曲の\r\nNORMAL / HARD / EXPERTで\r\nALL Marvelousを達成",
+    acquisitionEnglish:
+      "Clear the above songs on\r\nNORMAL/HARD/EXPERT\r\nwith ALL Marvelous."
+  },
+  {
+    id: 404175,
+    name: "宛城、炎上!! | Enjou, Enjou!!",
+    acquisition:
+      "上記楽曲の\r\nNORMAL / HARD / EXPERTで\r\nALL Marvelousを達成",
+    acquisitionEnglish:
+      "Clear the above songs on\r\nNORMAL/HARD/EXPERT\r\nwith ALL Marvelous."
+  },
+  {
+    id: 404184,
+    name: "CHUNITHM!",
+    acquisition: "「CHUNITHM × WACCA pt.1」 イベントゲート\n達成報酬",
+    acquisitionEnglish:
+      '"CHUNITHM × WACCA pt. 1" Event Gate achievement award'
+  },
+  {
+    id: 404188,
+    name: "See? It's easy, right?",
+    acquisition: "「CHUNITHM × WACCA pt.1」 イベントゲート\n達成報酬",
+    acquisitionEnglish:
+      '"CHUNITHM × WACCA pt. 1" Event Gate achievement award'
   }
 ];
 

@@ -2563,6 +2563,140 @@ const waccaIcons = [
     nameEnglish: null,
     acquisition: "Clear Necromantic\r\non Expert difficulty",
     acquisitionEnglish: null
+  },
+  {
+    id: 402039,
+    path: "S04/uT_UICN_S04_00_39",
+    name: "The ether",
+    nameEnglish: null,
+    acquisition: "「CHUNITHM × WACCA pt.1」 イベントゲート\n達成報酬",
+    acquisitionEnglish:
+      '"CHUNITHM × WACCA pt. 1" Event Gate achievement award'
+  },
+  {
+    id: 402037,
+    path: "S04/uT_UICN_S04_00_37",
+    name: "Teriqma",
+    nameEnglish: null,
+    acquisition: "「CHUNITHM × WACCA pt.1」 イベントゲート\n達成報酬",
+    acquisitionEnglish:
+      '"CHUNITHM × WACCA pt. 1" Event Gate achievement award'
+  },
+  {
+    id: 402028,
+    path: "S04/uT_UICN_S04_00_28",
+    name: "Enjou, enjou!!",
+    nameEnglish: null,
+    acquisition: "「CHUNITHM × WACCA pt.1」 イベントゲート\n達成報酬",
+    acquisitionEnglish:
+      '"CHUNITHM × WACCA pt. 1" Event Gate achievement award'
+  },
+  {
+    id: 402036,
+    path: "S04/uT_UICN_S04_00_36",
+    name: "Ray Tuning",
+    nameEnglish: null,
+    acquisition: "「CHUNITHM × WACCA pt.1」 イベントゲート\n達成報酬",
+    acquisitionEnglish:
+      '"CHUNITHM × WACCA pt. 1" Event Gate achievement award'
+  },
+  {
+    id: 402030,
+    path: "S04/uT_UICN_S04_00_30",
+    name: "Kattobi KEIKYU Rider",
+    nameEnglish: null,
+    acquisition: "「CHUNITHM × WACCA pt.1」 イベントゲート\n達成報酬",
+    acquisitionEnglish:
+      '"CHUNITHM × WACCA pt. 1" Event Gate achievement award'
+  },
+  {
+    id: 402020,
+    path: "S04/uT_UICN_S04_00_20",
+    name: "Blessed",
+    nameEnglish: null,
+    acquisition: "「CHUNITHM × WACCA pt.1」 イベントゲート\n達成報酬",
+    acquisitionEnglish:
+      '"CHUNITHM × WACCA pt. 1" Event Gate achievement award'
+  },
+  {
+    id: 402029,
+    path: "S04/uT_UICN_S04_00_29",
+    name: "folern",
+    nameEnglish: null,
+    acquisition: "「CHUNITHM × WACCA pt.1」 イベントゲート\n達成報酬",
+    acquisitionEnglish:
+      '"CHUNITHM × WACCA pt. 1" Event Gate achievement award'
+  },
+  {
+    id: 402042,
+    path: "S04/uT_UICN_S04_00_42",
+    name: "Tsukuyomi Step",
+    nameEnglish: null,
+    acquisition: "「CHUNITHM × WACCA pt.1」 イベントゲート\n達成報酬",
+    acquisitionEnglish:
+      '"CHUNITHM × WACCA pt. 1" Event Gate achievement award'
+  },
+  {
+    id: 402034,
+    path: "S04/uT_UICN_S04_00_34",
+    name: "Lover's Trick",
+    nameEnglish: null,
+    acquisition: "「CHUNITHM × WACCA pt.1」 イベントゲート\n達成報酬",
+    acquisitionEnglish:
+      '"CHUNITHM × WACCA pt. 1" Event Gate achievement award'
+  },
+  {
+    id: 402041,
+    path: "S04/uT_UICN_S04_00_41",
+    name: "Trrricksters!!",
+    nameEnglish: null,
+    acquisition: "「CHUNITHM × WACCA pt.1」 イベントゲート\n達成報酬",
+    acquisitionEnglish:
+      '"CHUNITHM × WACCA pt. 1" Event Gate achievement award'
+  },
+  {
+    id: 402045,
+    path: "S04/uT_UICN_S04_00_45",
+    name: "Yume no hajimari",
+    nameEnglish: null,
+    acquisition: "「CHUNITHM × WACCA pt.1」 イベントゲート\n達成報酬",
+    acquisitionEnglish:
+      '"CHUNITHM × WACCA pt. 1" Event Gate achievement award'
+  },
+  {
+    id: 402024,
+    path: "S04/uT_UICN_S04_00_24",
+    name: "C & B",
+    nameEnglish: null,
+    acquisition: "「CHUNITHM × WACCA pt.1」 イベントゲート\n達成報酬",
+    acquisitionEnglish:
+      '"CHUNITHM × WACCA pt. 1" Event Gate achievement award'
+  },
+  {
+    id: 402053,
+    path: "S04/uT_UICN_S04_00_53",
+    name: "Technopolis 2085",
+    nameEnglish: null,
+    acquisition: "「CHUNITHM × WACCA pt.1」 イベントゲート\n達成報酬",
+    acquisitionEnglish:
+      '"CHUNITHM × WACCA pt. 1" Event Gate achievement award'
+  },
+  {
+    id: 402022,
+    path: "S04/uT_UICN_S04_00_22",
+    name: "CHUNITHM",
+    nameEnglish: null,
+    acquisition: "「CHUNITHM × WACCA pt.1」 イベントゲート\n達成報酬",
+    acquisitionEnglish:
+      '"CHUNITHM × WACCA pt. 1" Event Gate achievement award'
+  },
+  {
+    id: 402054,
+    path: "S04/uT_UICN_S04_00_54",
+    name: "Miriam",
+    nameEnglish: null,
+    acquisition: "Technopolis 2085\r\nINFERNOで\r\nSSSを達成する",
+    acquisitionEnglish: "Clear Technopolis 2085 INFERNO with a SSS"
   }
 ];
 

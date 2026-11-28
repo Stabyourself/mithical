@@ -15430,14 +15430,12 @@ const waccaSongs = [
       {
         difficulty: 3,
         gameVersion: 400,
-        charter: "Dj",
-        hideUntilAnyPlayed: true
+        charter: "Dj"
       },
       {
         difficulty: 9.8,
         gameVersion: 400,
-        charter: "Dj",
-        hideUntilAnyPlayed: true
+        charter: "Dj"
       },
       {
         difficulty: 13.4,
@@ -15463,14 +15461,12 @@ const waccaSongs = [
       {
         difficulty: 3,
         gameVersion: 400,
-        charter: "ngobody.",
-        hideUntilAnyPlayed: true
+        charter: "ngobody."
       },
       {
         difficulty: 8,
         gameVersion: 400,
-        charter: "ngobody.",
-        hideUntilAnyPlayed: true
+        charter: "ngobody."
       },
       {
         difficulty: 12.6,
@@ -15490,20 +15486,18 @@ const waccaSongs = [
     gameVersion: 400,
     bpm: 185,
     imageName: "S04/uT_J_S04_156.webp",
-    category: "バラエティ",
+    category: "アニメ／ＰＯＰ",
     releaseDate: "2026-10-17",
     sheets: [
       {
         difficulty: 2,
         gameVersion: 400,
-        charter: "おはよう、xafnzeed",
-        hideUntilAnyPlayed: true
+        charter: "おはよう、xafnzeed"
       },
       {
         difficulty: 7.5,
         gameVersion: 400,
-        charter: "你好，xafnzeed",
-        hideUntilAnyPlayed: true
+        charter: "你好，xafnzeed"
       },
       {
         difficulty: 13,
@@ -15529,14 +15523,12 @@ const waccaSongs = [
       {
         difficulty: 2,
         gameVersion: 400,
-        charter: "araragormous",
-        hideUntilAnyPlayed: true
+        charter: "araragormous"
       },
       {
         difficulty: 8,
         gameVersion: 400,
-        charter: "araragormous",
-        hideUntilAnyPlayed: true
+        charter: "araragormous"
       },
       {
         difficulty: 11.6,
@@ -15562,14 +15554,12 @@ const waccaSongs = [
       {
         difficulty: 3,
         gameVersion: 400,
-        charter: "Rafraud",
-        hideUntilAnyPlayed: true
+        charter: "Rafraud"
       },
       {
         difficulty: 8,
         gameVersion: 400,
-        charter: "Rafrauda",
-        hideUntilAnyPlayed: true
+        charter: "Rafrauda"
       },
       {
         difficulty: 12.8,
@@ -15595,14 +15585,12 @@ const waccaSongs = [
       {
         difficulty: 4,
         gameVersion: 400,
-        charter: "twis",
-        hideUntilAnyPlayed: true
+        charter: "twis"
       },
       {
         difficulty: 8.5,
         gameVersion: 400,
-        charter: "twis",
-        hideUntilAnyPlayed: true
+        charter: "twis"
       },
       {
         difficulty: 11,
@@ -15628,14 +15616,12 @@ const waccaSongs = [
       {
         difficulty: 4,
         gameVersion: 400,
-        charter: "plasmon [loop 19]",
-        hideUntilAnyPlayed: true
+        charter: "plasmon [loop 19]"
       },
       {
         difficulty: 8,
         gameVersion: 400,
-        charter: "plasmon [loop 41]",
-        hideUntilAnyPlayed: true
+        charter: "plasmon [loop 41]"
       },
       {
         difficulty: 12.5,
@@ -15661,14 +15647,12 @@ const waccaSongs = [
       {
         difficulty: 3,
         gameVersion: 400,
-        charter: "plasmougi",
-        hideUntilAnyPlayed: true
+        charter: "plasmougi"
       },
       {
         difficulty: 8,
         gameVersion: 400,
-        charter: "plasmougi",
-        hideUntilAnyPlayed: true
+        charter: "plasmougi"
       },
       {
         difficulty: 11.9,
@@ -15700,14 +15684,12 @@ const waccaSongs = [
       {
         difficulty: 4,
         gameVersion: 400,
-        charter: "「紬」",
-        hideUntilAnyPlayed: true
+        charter: "「紬」"
       },
       {
         difficulty: 7.8,
         gameVersion: 400,
-        charter: "「唯」 feat. オオカミ",
-        hideUntilAnyPlayed: true
+        charter: "「唯」 feat. オオカミ"
       },
       {
         difficulty: 10.9,
@@ -15740,14 +15722,12 @@ const waccaSongs = [
       {
         difficulty: 5,
         gameVersion: 400,
-        charter: "Charting My Way",
-        hideUntilAnyPlayed: true
+        charter: "Charting My Way"
       },
       {
         difficulty: 9.7,
         gameVersion: 400,
-        charter: "Charting My Way",
-        hideUntilAnyPlayed: true
+        charter: "Charting My Way"
       },
       {
         difficulty: 12.4,
@@ -15774,14 +15754,12 @@ const waccaSongs = [
       {
         difficulty: 3,
         gameVersion: 400,
-        charter: "Mirzam",
-        hideUntilAnyPlayed: true
+        charter: "Mirzam"
       },
       {
         difficulty: 8.8,
         gameVersion: 400,
-        charter: "Mirzam",
-        hideUntilAnyPlayed: true
+        charter: "Mirzam"
       },
       {
         difficulty: 11.5,
@@ -15807,14 +15785,12 @@ const waccaSongs = [
       {
         difficulty: 5,
         gameVersion: 400,
-        charter: "ユキダマ",
-        hideUntilAnyPlayed: true
+        charter: "ユキダマ"
       },
       {
         difficulty: 10.0,
         gameVersion: 400,
-        charter: "ユキダマ",
-        hideUntilAnyPlayed: true
+        charter: "ユキダマ"
       },
       {
         difficulty: 12.3,
@@ -15846,14 +15822,12 @@ const waccaSongs = [
       {
         difficulty: 3,
         gameVersion: 400,
-        charter: "チルノ",
-        hideUntilAnyPlayed: true
+        charter: "チルノ"
       },
       {
         difficulty: 9.9,
         gameVersion: 400,
-        charter: "チルノ",
-        hideUntilAnyPlayed: true
+        charter: "チルノ"
       },
       {
         difficulty: 12.0,
@@ -15885,14 +15859,12 @@ const waccaSongs = [
       {
         difficulty: 4,
         gameVersion: 400,
-        charter: "Amaru",
-        hideUntilAnyPlayed: true
+        charter: "Amaru"
       },
       {
         difficulty: 8.7,
         gameVersion: 400,
-        charter: "Rallapy.",
-        hideUntilAnyPlayed: true
+        charter: "Rallapy."
       },
       {
         difficulty: 12.5,
@@ -15919,14 +15891,12 @@ const waccaSongs = [
       {
         difficulty: 4,
         gameVersion: 400,
-        charter: "GomeZ",
-        hideUntilAnyPlayed: true
+        charter: "GomeZ"
       },
       {
         difficulty: 9.9,
         gameVersion: 400,
-        charter: "GomeZ",
-        hideUntilAnyPlayed: true
+        charter: "GomeZ"
       },
       {
         difficulty: 12.8,
@@ -15952,14 +15922,12 @@ const waccaSongs = [
       {
         difficulty: 6,
         gameVersion: 400,
-        charter: "RocketW",
-        hideUntilAnyPlayed: true
+        charter: "RocketW"
       },
       {
         difficulty: 10.1,
         gameVersion: 400,
-        charter: "RocketW",
-        hideUntilAnyPlayed: true
+        charter: "RocketW"
       },
       {
         difficulty: 13.5,
@@ -15985,19 +15953,438 @@ const waccaSongs = [
       {
         difficulty: 3,
         gameVersion: 400,
-        charter: "ADELEiNESUMMY",
-        hideUntilAnyPlayed: true
+        charter: "ADELEiNESUMMY"
       },
       {
         difficulty: 9.7,
         gameVersion: 400,
-        charter: "ADELEiNESUMMY",
-        hideUntilAnyPlayed: true
+        charter: "ADELEiNESUMMY"
       },
       {
         difficulty: 12.6,
         gameVersion: 400,
         charter: "ADELEiNESUMMY",
+        hideUntilAnyPlayed: true
+      }
+    ]
+  },
+  {
+    id: 4169,
+    title: "Blessed",
+    titleEnglish: null,
+    artist: "Palme",
+    dateAdded: 20261202,
+    dateRemoved: 0,
+    gameVersion: 400,
+    bpm: 165,
+    imageName: "S04/uT_J_S04_169.webp",
+    category: "バラエティ",
+    releaseDate: "2026-12-02",
+    sheets: [
+      {
+        difficulty: 3,
+        gameVersion: 400,
+        charter: "Jaio"
+      },
+      {
+        difficulty: 9,
+        gameVersion: 400,
+        charter: "Jaio"
+      },
+      {
+        difficulty: 11.8,
+        gameVersion: 400,
+        charter: "Jaio loves you!",
+        hideUntilAnyPlayed: true
+      }
+    ]
+  },
+  {
+    id: 4170,
+    title: "C & B",
+    titleEnglish: null,
+    artist: "PSYQUI feat. Such",
+    dateAdded: 20261202,
+    dateRemoved: 0,
+    gameVersion: 400,
+    bpm: 170,
+    imageName: "S04/uT_J_S04_170.webp",
+    category: "バラエティ",
+    releaseDate: "2026-12-02",
+    sheets: [
+      {
+        difficulty: 4,
+        gameVersion: 400,
+        charter: "ngobody."
+      },
+      {
+        difficulty: 10.3,
+        gameVersion: 400,
+        charter: "ngobody."
+      },
+      {
+        difficulty: 13.8,
+        gameVersion: 400,
+        charter: "N & G",
+        hideUntilAnyPlayed: true
+      }
+    ]
+  },
+  {
+    id: 4174,
+    title: "folern",
+    titleEnglish: null,
+    artist: "ぬゆり",
+    dateAdded: 20261202,
+    dateRemoved: 0,
+    gameVersion: 400,
+    bpm: 200,
+    imageName: "S04/uT_J_S04_174.webp",
+    category: "バラエティ",
+    releaseDate: "2026-12-02",
+    sheets: [
+      {
+        difficulty: 4,
+        gameVersion: 400,
+        charter: "Panaman"
+      },
+      {
+        difficulty: 10.9,
+        gameVersion: 400,
+        charter: "Panaman"
+      },
+      {
+        difficulty: 13.9,
+        gameVersion: 400,
+        charter: "Panaman",
+        hideUntilAnyPlayed: true
+      }
+    ]
+  },
+  {
+    id: 4175,
+    title: "Kattobi KEIKYU Rider",
+    titleEnglish: null,
+    artist: "Sampling Masters Mega 「CHUNITHM」 より",
+    dateAdded: 20261202,
+    dateRemoved: 0,
+    gameVersion: 400,
+    bpm: 220,
+    imageName: "S04/uT_J_S04_175.webp",
+    category: "バラエティ",
+    releaseDate: "2026-12-02",
+    sheets: [
+      {
+        difficulty: 6,
+        gameVersion: 400,
+        charter: "Amaru"
+      },
+      {
+        difficulty: 10,
+        gameVersion: 400,
+        charter: "Amaru"
+      },
+      {
+        difficulty: 11.5,
+        gameVersion: 400,
+        charter: "@: 特急ー羽田空港行きです。",
+        hideUntilAnyPlayed: true
+      },
+      {
+        difficulty: 13.9,
+        gameVersion: 400,
+        charter: "@: I like trains. (feat. Dj)",
+        hideUntilOnePlayed: true
+      }
+    ]
+  },
+  {
+    id: 4178,
+    title: "Lover's Trick",
+    titleEnglish: null,
+    artist: "litmus*",
+    dateAdded: 20261202,
+    dateRemoved: 0,
+    gameVersion: 400,
+    bpm: 130,
+    imageName: "S04/uT_J_S04_178.webp",
+    category: "バラエティ",
+    releaseDate: "2026-12-02",
+    sheets: [
+      {
+        difficulty: 4,
+        gameVersion: 400,
+        charter: "Mirzam"
+      },
+      {
+        difficulty: 8.8,
+        gameVersion: 400,
+        charter: "Dj"
+      },
+      {
+        difficulty: 13.5,
+        gameVersion: 400,
+        charter: "Dj + estoned",
+        hideUntilAnyPlayed: true
+      }
+    ]
+  },
+  {
+    id: 4180,
+    title: "Technopolis 2085",
+    titleEnglish: null,
+    artist: "PRASTIK DANCEFLOOR",
+    dateAdded: 20261202,
+    dateRemoved: 0,
+    gameVersion: 400,
+    bpm: 134,
+    imageName: "S04/uT_J_S04_180.webp",
+    category: "バラエティ",
+    releaseDate: "2026-12-02",
+    sheets: [
+      {
+        difficulty: 4,
+        gameVersion: 400,
+        charter: "Snowball"
+      },
+      {
+        difficulty: 9.7,
+        gameVersion: 400,
+        charter: "Snowball"
+      },
+      {
+        difficulty: 12.9,
+        gameVersion: 400,
+        charter: "rw",
+        hideUntilAnyPlayed: true
+      },
+      {
+        difficulty: 13.8,
+        gameVersion: 400,
+        charter: "Snowball",
+        hideUntilOnePlayed: true
+      }
+    ]
+  },
+  {
+    id: 4181,
+    title: "Teriqma",
+    titleEnglish: null,
+    artist: "owl＊tree",
+    dateAdded: 20261202,
+    dateRemoved: 0,
+    gameVersion: 400,
+    bpm: 128,
+    imageName: "S04/uT_J_S04_181.webp",
+    category: "バラエティ",
+    releaseDate: "2026-12-02",
+    sheets: [
+      {
+        difficulty: 3,
+        gameVersion: 400,
+        charter: "yitiao16"
+      },
+      {
+        difficulty: 7.7,
+        gameVersion: 400,
+        charter: "yitiao16"
+      },
+      {
+        difficulty: 12,
+        gameVersion: 400,
+        charter: "yitiao16",
+        hideUntilAnyPlayed: true
+      }
+    ]
+  },
+  {
+    id: 4182,
+    title: "The ether",
+    titleEnglish: null,
+    artist: "浜渦 正志",
+    dateAdded: 20261202,
+    dateRemoved: 0,
+    gameVersion: 400,
+    bpm: 196,
+    imageName: "S04/uT_J_S04_182.webp",
+    category: "バラエティ",
+    releaseDate: "2026-12-02",
+    sheets: [
+      {
+        difficulty: 4,
+        gameVersion: 400,
+        charter: "やあああ"
+      },
+      {
+        difficulty: 10.7,
+        gameVersion: 400,
+        charter: "守護天使 // やあああ"
+      },
+      {
+        difficulty: 13.7,
+        gameVersion: 400,
+        charter: "XXXXXX = NO TOUCH! // やあああ！！！",
+        hideUntilAnyPlayed: true
+      }
+    ]
+  },
+  {
+    id: 4185,
+    title: "Trrricksters!!",
+    titleEnglish: null,
+    artist: "s-don",
+    dateAdded: 20261202,
+    dateRemoved: 0,
+    gameVersion: 400,
+    bpm: 155,
+    imageName: "S04/uT_J_S04_185.webp",
+    category: "バラエティ",
+    releaseDate: "2026-12-02",
+    sheets: [
+      {
+        difficulty: 4,
+        gameVersion: 400,
+        charter: "やああす！！"
+      },
+      {
+        difficulty: 10.7,
+        gameVersion: 400,
+        charter: "やああす！！"
+      },
+      {
+        difficulty: 13.7,
+        gameVersion: 400,
+        charter: "THE TRICKSTERS:レイ /vs/ TECHNO LAB",
+        hideUntilAnyPlayed: true
+      }
+    ]
+  },
+  {
+    id: 4188,
+    title: "Yume no hajimari",
+    titleEnglish: null,
+    artist: "Virtual Cat「CHUNITHM」より",
+    dateAdded: 20261202,
+    dateRemoved: 0,
+    gameVersion: 400,
+    bpm: 98,
+    imageName: "S04/uT_J_S04_188.webp",
+    category: "バラエティ",
+    releaseDate: "2026-12-02",
+    sheets: [
+      {
+        difficulty: 1,
+        gameVersion: 400,
+        charter: "xafnzeed no nemuri"
+      },
+      {
+        difficulty: 5,
+        gameVersion: 400,
+        charter: "xafnzeed no nemuri"
+      },
+      {
+        difficulty: 10,
+        gameVersion: 400,
+        charter: "xafnzeed no nemuri",
+        hideUntilAnyPlayed: true
+      },
+      {
+        difficulty: 12.8,
+        gameVersion: 400,
+        charter: "Achroma",
+        hideUntilOnePlayed: true
+      }
+    ]
+  },
+  {
+    id: 4190,
+    title: "ツクヨミステップ | Tsukuyomi Step",
+    titleEnglish: null,
+    artist: "ユリイ・カノン feat. nameless 「CHUNITHM」より",
+    dateAdded: 20261202,
+    dateRemoved: 0,
+    gameVersion: 400,
+    bpm: 172,
+    imageName: "S04/uT_J_S04_190.webp",
+    category: "バラエティ",
+    releaseDate: "2026-12-02",
+    sheets: [
+      {
+        difficulty: 3,
+        gameVersion: 400,
+        charter: "ザフン・シード"
+      },
+      {
+        difficulty: 9.4,
+        gameVersion: 400,
+        charter: "ザフン・シード"
+      },
+      {
+        difficulty: 13.2,
+        gameVersion: 400,
+        charter: "ユリイ・ザフン feat. gormless",
+        hideUntilAnyPlayed: true
+      }
+    ]
+  },
+  {
+    id: 4191,
+    title: "光線チューニング | Ray Tuning",
+    titleEnglish: null,
+    artist: "NayutalieN 「CHUNITHM」より",
+    dateAdded: 20261202,
+    dateRemoved: 0,
+    gameVersion: 400,
+    bpm: 190,
+    imageName: "S04/uT_J_S04_191.webp",
+    category: "バラエティ",
+    releaseDate: "2026-12-02",
+    sheets: [
+      {
+        difficulty: 4,
+        gameVersion: 400,
+        charter: "plasmalieN"
+      },
+      {
+        difficulty: 9.7,
+        gameVersion: 400,
+        charter: "plasmalieN"
+      },
+      {
+        difficulty: 12.8,
+        gameVersion: 400,
+        charter: "plasmalieN",
+        hideUntilAnyPlayed: true
+      }
+    ]
+  },
+  {
+    id: 4192,
+    title: "宛城、炎上!! | Enjou, Enjou!!",
+    titleEnglish: null,
+    artist: "NayutalieN 「CHUNITHM」より",
+    dateAdded: 20261202,
+    dateRemoved: 0,
+    gameVersion: 400,
+    bpm: 175,
+    imageName: "S04/uT_J_S04_192.webp",
+    category: "バラエティ",
+    releaseDate: "2026-12-02",
+    sheets: [
+      {
+        difficulty: 5,
+        gameVersion: 400,
+        charter: "EnDjou"
+      },
+      {
+        difficulty: 10.7,
+        gameVersion: 400,
+        charter: "EnDjou"
+      },
+      {
+        difficulty: 14.1,
+        gameVersion: 400,
+        charter: "Dj",
         hideUntilAnyPlayed: true
       }
     ]
