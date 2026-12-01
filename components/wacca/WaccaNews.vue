@@ -255,7 +255,9 @@ $news-padding-y: 14px;
   }
 
   :deep(.news-extra-small) {
+    display: block;
     font-size: 0.67em;
+    line-height: 1.5;
   }
 
   :deep(hr) {
