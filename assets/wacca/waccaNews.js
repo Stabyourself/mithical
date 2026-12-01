@@ -39,7 +39,7 @@ Completing the GekiChuMai trio of games, we're bringing you some songs from CHUN
 ![chuni-4](/wacca/img/news/chuni-4.webp)
 ![chuni-5](/wacca/img/news/chuni-5.webp)
 
-**Note:** Some of these charts will need to be unlocked through progressing a new gate.
+**Note:** Some of these charts will need to be unlocked through progressing a new gate that can be selected when you log in.
 Playing the new CHUNITHM originals will give you bonus gate progress, so make sure to check them out!
 
 ---
