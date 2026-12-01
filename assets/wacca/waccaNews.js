@@ -60,11 +60,12 @@ Playing the new CHUNITHM originals added in this update will give you bonus gate
 
 This update's been a long time coming and we're really excited to share it with you all, thank you so much for being patient and please enjoy the update!
 
+###### ***Some content may have to be unlocked first**
+
+---
+
 <span class="news-extra-small"><em>W+ is a fan project and not affiliated with or endorsed by SEGA. This is a one-way event bringing new content to W+ only.</em></span>
 
-###### ***Some content may have to be unlocked first**
- 
- 
 ⠀  
 `
   },
