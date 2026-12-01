@@ -40,7 +40,7 @@ Completing the GekiChuMai trio of games, we're bringing you some songs from CHUN
 ![chuni-5](/wacca/img/news/chuni-5.webp)
 
 **Note:** Some of these charts will need to be unlocked through progressing a new gate that can be selected when you log in.
-Playing the new CHUNITHM originals will give you bonus gate progress, so make sure to check them out!
+Playing the new CHUNITHM originals added in this update will give you bonus gate progress, so make sure to check them out!
 
 ---
 
@@ -51,15 +51,16 @@ Playing the new CHUNITHM originals will give you bonus gate progress, so make su
 - Fixed the chart offset for *Jägermeister* **[INFERNO]**
 - Fixed *Y.Y.Y!!* AM title unlock freezing the game on credit end
 - Made lighting on Plus-exclusive cosmetics not bass-boosted
+- Updated rotating attract screen songs to include Plus songs
 - Various other cosmetic and UI changes
 
 ---
 
 This update's been a long time coming and we're really excited to share it with you all, thank you so much for being patient and please enjoy the update!
 
-<small>W+ is a fan project and not affiliated with or endorsed by SEGA. This is a one-way event bringing new content to W+ only.</small>
+<small>*W+ is a fan project and not affiliated with or endorsed by SEGA. This is a one-way event bringing new content to W+ only.*</small>
 
-###### **Some content may have to be unlocked first**
+###### ***Some content may have to be unlocked first**
  
  
 ⠀  
@@ -79,7 +80,7 @@ Was something missing yesterday, why is there another announcement? Something go
 
 Surely that's all now. Thank you again and please enjoy the update!
 
-###### **Some content may have to be unlocked first**
+###### ***Some content may have to be unlocked first**
  
  
 ⠀  
@@ -117,7 +118,7 @@ For those that missed anything the first time, we have prepared some recap episo
 
 And that's a wrap! We hope you've enjoyed your viewing experience thus far!
 
-###### **Some content may have to be unlocked first**
+###### ***Some content may have to be unlocked first**
  
  
 ⠀  
@@ -172,7 +173,7 @@ along with other minor adjustments and changes
 
 That's all for now! Enjoy!
 
-###### **Some content may have to be unlocked first**
+###### ***Some content may have to be unlocked first**
  
  
 ⠀  
@@ -423,7 +424,7 @@ Last but not least, Lunatic mode has been unlocked
 
 Please look forward to it! Hopefully there won't be any strange incidents involving silent songs that m̴i̸g̶h̶t̴ ̷c̴a̴u̴s̴e̵ ̶a̸n̴y̵ ̷w̷e̸i̸r̴d̶ g̷̛̃̈́̃ľ̴̋̔͝i̸̊̓̅͠t̸c̷͂͑̄͝h̴͋͘͜è̶͗̉͘s̵̒̽̌͑.̶́̿͒̔.̷̑͂. C͔HECK THE R̶̤̣̽̀ECƠ̶̏̌̈Ȓ̴͝DS
 
-###### **Some content may have to be unlocked first*
+###### ***Some content may have to be unlocked first*
 
 ⠀
 `

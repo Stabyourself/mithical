@@ -2682,6 +2682,14 @@ const waccaIcons = [
       '"CHUNITHM × WACCA pt. 1" Event Gate achievement award'
   },
   {
+    id: 402054,
+    path: "S04/uT_UICN_S04_00_54",
+    name: "Miriam",
+    nameEnglish: null,
+    acquisition: "Technopolis 2085\r\nINFERNOで\r\nSSSを達成する",
+    acquisitionEnglish: "Clear Technopolis 2085 INFERNO with a SSS"
+  },
+  {
     id: 402022,
     path: "S04/uT_UICN_S04_00_22",
     name: "CHUNITHM",
@@ -2689,14 +2697,6 @@ const waccaIcons = [
     acquisition: "「CHUNITHM × WACCA pt.1」 イベントゲート\n達成報酬",
     acquisitionEnglish:
       '"CHUNITHM × WACCA pt. 1" Event Gate achievement award'
-  },
-  {
-    id: 402054,
-    path: "S04/uT_UICN_S04_00_54",
-    name: "Miriam",
-    nameEnglish: null,
-    acquisition: "Technopolis 2085\r\nINFERNOで\r\nSSSを達成する",
-    acquisitionEnglish: "Clear Technopolis 2085 INFERNO with a SSS"
   }
 ];
 
