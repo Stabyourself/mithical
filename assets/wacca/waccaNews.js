@@ -8,6 +8,8 @@ Completing the GekiChuMai trio of games, we're bringing you some songs from CHUN
 
 ![chuni_gayte_1](/wacca/img/news/chuni_gayte_1.webp)
 
+<span class="news-extra-small"><em>Credit: SiameseDerp</em></span>
+
 ---
 
 ### **W+ ep. ORIGIN:**
@@ -58,7 +60,7 @@ Playing the new CHUNITHM originals added in this update will give you bonus gate
 
 This update's been a long time coming and we're really excited to share it with you all, thank you so much for being patient and please enjoy the update!
 
-<small>*W+ is a fan project and not affiliated with or endorsed by SEGA. This is a one-way event bringing new content to W+ only.*</small>
+<span class="news-extra-small"><em>W+ is a fan project and not affiliated with or endorsed by SEGA. This is a one-way event bringing new content to W+ only.</em></span>
 
 ###### ***Some content may have to be unlocked first**
  

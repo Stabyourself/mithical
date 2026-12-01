@@ -254,6 +254,10 @@ $news-padding-y: 14px;
     font-size: 0.9em;
   }
 
+  :deep(.news-extra-small) {
+    font-size: 0.67em;
+  }
+
   :deep(hr) {
     border: none;
     border-top: 1px solid rgba(255, 255, 255, 0.2);
