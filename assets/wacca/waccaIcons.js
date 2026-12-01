@@ -2513,7 +2513,7 @@ const waccaIcons = [
     name: "Uncle Lime",
     nameEnglish: null,
     acquisition: "Play Mahalova and MVURBD",
-    acquisitionEnglish: "Play Mahalova and MVURBD"
+    acquisitionEnglish: "Play Mahalova and MVURBD<br><news-extra-small><em>Credit: SiameseDerp</em></news-extra-small>"
   },
   {
     id: 402012,
@@ -2537,7 +2537,7 @@ const waccaIcons = [
     name: "Super Abnormia",
     nameEnglish: null,
     acquisition:
-      "Clear Super Abnormia\r\non Normal, Hard, and Expert difficulty",
+      "Clear Super Abnormia\r\non Normal, Hard, and Expert difficulty<br><news-extra-small><em>Credit: SaintSFGil</em></news-extra-small>",
     acquisitionEnglish: null
   },
   {
@@ -2545,7 +2545,7 @@ const waccaIcons = [
     path: "S04/uT_UICN_S04_00_15",
     name: "sys_dei/cide",
     nameEnglish: null,
-    acquisition: "Clear sys/dei_cide\r\non Normal, Hard, and Expert difficulty",
+    acquisition: "Clear sys/dei_cide\r\non Normal, Hard, and Expert difficulty<br><news-extra-small><em>Credit: SaintSFGil</em></news-extra-small>",
     acquisitionEnglish: null
   },
   {
@@ -2553,7 +2553,7 @@ const waccaIcons = [
     path: "S04/uT_UICN_S04_00_16",
     name: "Seiga Kaku",
     nameEnglish: null,
-    acquisition: "Clear Necromantic\r\non Expert difficulty with a Full Combo",
+    acquisition: "Clear Necromantic\r\non Expert difficulty with a Full Combo<br><news-extra-small><em>Credit: annbread</em></news-extra-small>",
     acquisitionEnglish: null
   },
   {
@@ -2561,7 +2561,7 @@ const waccaIcons = [
     path: "S04/uT_UICN_S04_00_17",
     name: "Yoshika Miyako",
     nameEnglish: null,
-    acquisition: "Clear Necromantic\r\non Expert difficulty",
+    acquisition: "Clear Necromantic\r\non Expert difficulty<br><news-extra-small><em>Credit: annbread</em></news-extra-small>",
     acquisitionEnglish: null
   },
   {
