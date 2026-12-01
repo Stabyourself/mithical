@@ -1,5 +1,71 @@
 const waccaNews = [
   {
+    title: "**[Content]** CHUNITHM x WACCA Plus Update",
+    date: "2026-12-02",
+    body: `# SHOW ME YOUR CHUNITHM
+
+Completing the GekiChuMai trio of games, we're bringing you some songs from CHUNITHM!
+
+![chuni_gayte_1](/wacca/img/news/chuni_gayte_1.webp)
+
+---
+
+### **W+ ep. ORIGIN:**
+- *The ether*
+- *Teriqma*
+- *Enjou, enjou!!*
+
+### **W+ ep. STAR:**
+- *Ray Tuning*
+- *Kattobi KEIKYU Rider*
+
+### **W+ ep. AMAZON:**
+- *Blessed*
+- *folern*
+
+### **W+ ep. CRYSTAL:**
+- *Tsukuyomi Step*
+- *Lover's Trick*
+- *Trrricksters!!*
+
+### **W+ ep. PARADISE:**
+- *Yume no hajimari*
+- *C & B*
+- *TECHNOPOLIS 2085*
+
+![chuni-1](/wacca/img/news/chuni-1.webp)
+![chuni-2](/wacca/img/news/chuni-2.webp)
+![chuni-3](/wacca/img/news/chuni-3.webp)
+![chuni-4](/wacca/img/news/chuni-4.webp)
+![chuni-5](/wacca/img/news/chuni-5.webp)
+
+**Note:** Some of these charts will need to be unlocked through progressing a new gate.
+Playing the new CHUNITHM originals will give you bonus gate progress, so make sure to check them out!
+
+---
+
+**We've also made the following changes and fixes:**
+- Fixed a broken hold in *UNDEAD* **[HARD]**
+- Fixed the offset in the *Caramelldansen* music video
+- Changed an ambiguous hold in *Hainuwele* **[EXPERT]** to play more smoothly
+- Fixed the chart offset for *Jägermeister* **[INFERNO]**
+- Fixed *Y.Y.Y!!* AM title unlock freezing the game on credit end
+- Made lighting on Plus-exclusive cosmetics not bass-boosted
+- Various other cosmetic and UI changes
+
+---
+
+This update's been a long time coming and we're really excited to share it with you all, thank you so much for being patient and please enjoy the update!
+
+<small>W+ is a fan project and not affiliated with or endorsed by SEGA. This is a one-way event bringing new content to W+ only.</small>
+
+###### **Some content may have to be unlocked first**
+ 
+ 
+⠀  
+`
+  },
+  {
     title: "**[Content]** Surely",
     date: "2026-11-08",
     body: `# **What?**
