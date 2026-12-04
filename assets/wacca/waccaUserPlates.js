@@ -475,7 +475,7 @@ const waccaUserPlates = [
     name: "Brazil",
     nameEnglish: "",
     acquisition: "",
-    acquisitionEnglish: 'Complete Stage Up "Dance III".'
+    acquisitionEnglish: 'Complete Stage Up "Dance III".<br><news-extra-small><em>Credit: yasu3d</em></news-extra-small>'
   },
   {
     id: 411002,
@@ -484,7 +484,7 @@ const waccaUserPlates = [
     nameEnglish: "",
     acquisition: "",
     acquisitionEnglish:
-      'Play "Pop Sequence", "Slapstick Parfait", and "Paved Garden" in order.'
+      `Play "Pop Sequence", "Slapstick Parfait", and "Paved Garden" in order.<br><news-extra-small><em>Credit: SiameseDerp</em></news-extra-small>`
   },
   {
     id: 411003,
@@ -492,7 +492,7 @@ const waccaUserPlates = [
     name: "Necromantic",
     nameEnglish: "",
     acquisition: "",
-    acquisitionEnglish: "Clear Necromantic Inferno"
+    acquisitionEnglish: `Clear Necromantic Inferno.<br><news-extra-small><em>Credit: annbread</em></news-extra-small>`
   }
 ];
 
