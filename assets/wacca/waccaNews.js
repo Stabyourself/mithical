@@ -54,6 +54,7 @@ Playing the new CHUNITHM originals added in this update will give you bonus gate
 - Fixed *Y.Y.Y!!* AM title unlock freezing the game on credit end
 - Changed an ambiguous hold in *Hainuwele* **[EXPERT]** to play more smoothly
 - Moved *Hello* to the ***ANIME/POP*** folder
+- Adjusted the Bingo tags of various songs
 - Made lighting on Plus-exclusive cosmetics not bass-boosted
 - Updated rotating attract screen songs to include Plus songs
 - Various other cosmetic and UI changes
