@@ -47,6 +47,7 @@ Playing the new CHUNITHM originals added in this update will give you bonus gate
 ---
 
 **We've also made the following changes and fixes:**
+
 - Fixed a broken hold in *UNDEAD* **[HARD]**
 - Fixed the offset in the *Caramelldansen* music video
 - Changed an ambiguous hold in *Hainuwele* **[EXPERT]** to play more smoothly
@@ -166,7 +167,7 @@ Also:
 
 ---
 
-There were also some translation notes in the fan subs:
+**There were also some translation notes in the fan subs:**
 
 - *Super Abnormia* **[INFERNO]** has been uprated to **14.8**. Enough people had difficulty with it compared to *sys/dei_cide* so now we have two 14.8s.
 - *cloud IX* **[EXPERT]** has been changed to **13.8**. Why now? Well, those who know and all that, I can't be specific.
