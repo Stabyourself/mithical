@@ -19,11 +19,11 @@
     />
 
     <div v-else-if="props.kind == 16" class="gacha-item-plate">
-      <img :src="`/wacca/img/plates/${item.path}.webp`" />
+      <img v-if="item" :src="`/wacca/img/plates/${item.path}.webp`" />
     </div>
 
     <div v-else-if="props.kind == 15" class="gacha-item-navigator">
-      <img :src="`/wacca/img/navigators/${item.path}.webp`" />
+      <img v-if="item" :src="`/wacca/img/navigators/${item.path}.webp`" />
 
       <div class="gacha-item-preview-item">
         {{ itemName(props.kind, props.id) }}
@@ -38,7 +38,7 @@
         {{ itemName(props.kind, props.id) }}
       </div>
 
-      <div class="colorscheme-wrapper">
+      <div v-if="item" class="colorscheme-wrapper">
         <div
           v-for="i in [0, 1, 2]"
           :key="i"

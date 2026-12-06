@@ -15,5 +15,8 @@ export function useLocalized() {
 export function useCategoryName() {
   const language = useState("language");
 
-  return (category) => (language.value === "ja" ? category.ja : category.en);
+  return (category) => {
+    if (!category) return "";
+    return language.value === "ja" ? category.ja : category.en;
+  };
 }

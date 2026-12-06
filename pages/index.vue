@@ -4,7 +4,7 @@
       <div
         class="waifu"
         :style="{
-          backgroundImage: `url(/wacca/img/navigators/${navigator.path}.webp)`
+          backgroundImage: `url(/wacca/img/navigators/${navigator?.path}.webp)`
         }"
       ></div>
     </v-container>
@@ -185,7 +185,10 @@ const level = computed(() => {
 const navigator = computed(() => {
   let navigatorId = profile.value.options[1004] || 310001;
 
-  return waccaNavigators.find((n) => n.id === navigatorId);
+  // Unknown ids fall back to the first navigator instead of breaking the page
+  return (
+    waccaNavigators.find((n) => n.id === navigatorId) ?? waccaNavigators[0]
+  );
 });
 
 const iconId = computed(() => {
