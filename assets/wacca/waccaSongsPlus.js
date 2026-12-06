@@ -16362,7 +16362,7 @@ const waccaSongs = [
     id: 4192,
     title: "宛城、炎上!! | Enjou, Enjou!!",
     titleEnglish: null,
-    artist: "NayutalieN 「CHUNITHM」より",
+    artist: "Cranky feat.おもしろ三国志",
     dateAdded: 20261202,
     dateRemoved: 0,
     gameVersion: 400,
