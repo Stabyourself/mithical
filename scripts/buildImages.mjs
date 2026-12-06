@@ -9,14 +9,23 @@
 // already up to date so repeat runs (e.g. every `yarn dev` start) are
 // near-instant.
 
+import { existsSync } from "node:fs";
 import { readdir, mkdir, stat } from "node:fs/promises";
-import { join, dirname, relative, extname, basename } from "node:path";
+import { join, resolve, dirname, relative, extname, basename } from "node:path";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const SRC_DIR = join(__dirname, "..", "assets", "wacca", "img");
-const DEST_DIR = join(__dirname, "..", "public", "wacca", "img");
+const DATA_DIR = resolve(
+  __dirname,
+  "..",
+  process.env.MITHICAL_DATA_DIR ||
+    (existsSync(join(__dirname, "..", "mithical-data"))
+      ? "mithical-data"
+      : "mithical-data-stub")
+);
+const SRC_DIR = join(DATA_DIR, "img-src");
+const DEST_DIR = join(DATA_DIR, "public", "img");
 const WEBP_QUALITY = 82;
 
 async function* walk(dir) {
@@ -44,6 +53,10 @@ async function isUpToDate(srcPath, destPath) {
 }
 
 async function main() {
+  if (!existsSync(SRC_DIR)) {
+    console.log(`[buildImages] no ${SRC_DIR}, skipping`);
+    return;
+  }
   let converted = 0;
   let skipped = 0;
 

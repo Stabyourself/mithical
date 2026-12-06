@@ -38,7 +38,7 @@
 </style>
 
 <script setup>
-import waccaBoxes from "~/assets/wacca/waccaBoxes.js";
+import waccaBoxes from "#mithical-data/tables/waccaBoxes.js";
 
 definePageMeta({
   middleware: ["auth"]

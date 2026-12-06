@@ -131,12 +131,12 @@
 
 <script setup>
 import { delegate } from "tippy.js";
-import waccaIcons from "~/assets/wacca/waccaIcons.js";
-import waccaSoundEffects from "~/assets/wacca/waccaSoundEffects.js";
-import waccaTitles from "~/assets/wacca/waccaTitles.js";
-import waccaSymbolColors from "~/assets/wacca/waccaSymbolColors.js";
-import waccaUserPlates from "~/assets/wacca/waccaUserPlates.js";
-import waccaNavigators from "~/assets/wacca/waccaNavigators";
+import waccaIcons from "#mithical-data/tables/waccaIcons.js";
+import waccaSoundEffects from "#mithical-data/tables/waccaSoundEffects.js";
+import waccaTitles from "#mithical-data/tables/waccaTitles.js";
+import waccaSymbolColors from "#mithical-data/tables/waccaSymbolColors.js";
+import waccaUserPlates from "#mithical-data/tables/waccaUserPlates.js";
+import waccaNavigators from "#mithical-data/tables/waccaNavigators";
 
 const categories = [
   {

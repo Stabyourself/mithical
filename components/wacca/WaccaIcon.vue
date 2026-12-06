@@ -3,7 +3,7 @@
 </template>
 
 <script setup>
-import waccaIcons from "~/assets/wacca/waccaIcons.js";
+import waccaIcons from "#mithical-data/tables/waccaIcons.js";
 
 const props = defineProps({
   icon: Number

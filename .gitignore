@@ -6,4 +6,4 @@ node_modules
 .output
 .env
 dist
-public/wacca/img/**/*.webp
+/mithical-data/

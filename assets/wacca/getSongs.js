@@ -1,5 +1,5 @@
-import songsReverse from "./waccaSongsReverse.js";
-import songsPlus from "./waccaSongsPlus.js";
+import songsReverse from "#mithical-data/tables/waccaSongsReverse.js";
+import songsPlus from "#mithical-data/tables/waccaSongsPlus.js";
 
 function getSongs(version) {
   if (version <= 300) {

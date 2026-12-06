@@ -536,11 +536,11 @@ definePageMeta({
   middleware: ["auth"]
 });
 
-import waccaUserPlates from "~/assets/wacca/waccaUserPlates.js";
-import waccaTitles from "~/assets/wacca/waccaTitles.js";
-import waccaIcons from "~/assets/wacca/waccaIcons.js";
-import waccaSymbolColors from "~/assets/wacca/waccaSymbolColors.js";
-import waccaSoundEffects from "~/assets/wacca/waccaSoundEffects.js";
+import waccaUserPlates from "#mithical-data/tables/waccaUserPlates.js";
+import waccaTitles from "#mithical-data/tables/waccaTitles.js";
+import waccaIcons from "#mithical-data/tables/waccaIcons.js";
+import waccaSymbolColors from "#mithical-data/tables/waccaSymbolColors.js";
+import waccaSoundEffects from "#mithical-data/tables/waccaSoundEffects.js";
 import { getSongById } from "~/assets/wacca/getSongs.js";
 import { chartPath } from "~/assets/wacca/playfield/merChart.js";
 import { formatDifficulty } from "~/assets/js/util";

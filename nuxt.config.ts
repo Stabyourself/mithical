@@ -1,5 +1,15 @@
 // https://v3.nuxtjs.org/api/configuration/nuxt.config
 import vuetify, { transformAssetUrls } from "vite-plugin-vuetify";
+import { existsSync } from "node:fs";
+import { resolve, join } from "node:path";
+
+// Game data is in the private mithical-data repo, cloned into this folder.
+// Without it mithical-data-stub is used. MITHICAL_DATA_DIR overrides both
+const dataDir = resolve(
+  process.env.MITHICAL_DATA_DIR ||
+    (existsSync("mithical-data") ? "mithical-data" : "mithical-data-stub")
+);
+console.log(`[mithical-data] using ${dataDir}`);
 
 export default defineNuxtConfig({
   css: [
@@ -8,6 +18,7 @@ export default defineNuxtConfig({
     "vuetify/_styles.scss",
     "~/assets/vuetify.scss",
     "~/assets/roboto.scss",
+    join(dataDir, "fonts", "fonts.css"),
     "glightbox/dist/css/glightbox.min.css"
   ],
 
@@ -34,6 +45,15 @@ export default defineNuxtConfig({
   },
 
   ssr: false,
+
+  alias: {
+    "#mithical-data": dataDir
+  },
+
+  nitro: {
+    // mithical-data/public is served at /wacca
+    publicAssets: [{ dir: join(dataDir, "public"), baseURL: "/wacca" }]
+  },
 
   // No Nuxt DevTools overlay in dev
   devtools: { enabled: false },

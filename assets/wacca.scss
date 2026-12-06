@@ -1,35 +1,4 @@
-@font-face {
-  font-family: "judgement_font";
-  font-style: normal;
-  font-weight: 400;
-  src: url("~/assets/font/judgement_font.woff2") format("woff2");
-}
-
-// The game's ring font. One weight, so claim them all instead of
-// letting the browser fake bold
-@font-face {
-  font-family: "ring_font";
-  font-style: normal;
-  font-weight: 100 900;
-  font-display: swap;
-  src: url("~/assets/font/ring_font.woff2") format("woff2");
-}
-
-// Ring score digits and its "SCORE" label, only the glyphs those need
-@font-face {
-  font-family: "label_font";
-  font-style: normal;
-  font-weight: 100 900;
-  src: url("~/assets/font/label_font.woff2") format("woff2");
-}
-
-// Used on user plates for player name.
-@font-face {
-  font-family: "plate_font";
-  font-style: normal;
-  font-weight: 100 900;
-  src: url("~/assets/font/plate_font.woff2") format("woff2");
-}
+// Game fonts are in mithical-data/fonts/fonts.css
 
 // Page background pattern per theme, see app.vue
 .v-theme--waccaLight .wacca-page,

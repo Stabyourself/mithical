@@ -27,7 +27,7 @@ import PlayfieldSession, {
   option,
   ringLayout
 } from "./PlayfieldSession.js";
-import waccaSymbolColors from "../waccaSymbolColors.js";
+import waccaSymbolColors from "#mithical-data/tables/waccaSymbolColors.js";
 
 const DEG = Math.PI / 180;
 

@@ -162,8 +162,8 @@
 </style>
 
 <script setup>
-import waccaNavigators from "~/assets/wacca/waccaNavigators.js";
-import waccaNews from "~/assets/wacca/waccaNews.js";
+import waccaNavigators from "#mithical-data/tables/waccaNavigators.js";
+import waccaNews from "#mithical-data/tables/waccaNews.js";
 
 definePageMeta({
   middleware: ["auth"]
