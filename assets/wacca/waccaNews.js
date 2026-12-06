@@ -1,7 +1,7 @@
 const waccaNews = [
   {
     title: "**[Content]** CHUNITHM x WACCA Plus Update",
-    date: "2026-12-02",
+    date: "2026-12-07",
     body: `# SHOW ME YOUR CHUNITHM
 
 Completing the GekiChuMai trio of games, we're bringing you some songs from CHUNITHM!
