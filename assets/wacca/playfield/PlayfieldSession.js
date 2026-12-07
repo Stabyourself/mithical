@@ -1178,6 +1178,7 @@ export default class PlayfieldSession {
         );
     const hidden = (object, k) =>
       reverse !== -1 && (k !== 0 || object.reverse !== reverse);
+    const unplayed = !this.features.autoplay && !this.playing;
 
     // This loop, and the ones before and after when they reach into view
     for (let k = -1; k <= 1; k++) {
@@ -1226,9 +1227,13 @@ export default class PlayfieldSession {
           });
         }
 
-        // Hit notes are gone. The rest keep going until they've scrolled past the line, notes
-        // from before a seek or while scrubbing too, so their arrows scroll out instead of popping
+        // Hit notes are gone. Missed ones keep going until they've scrolled past the line
         if (this.judgedNotes.has(key) && !this.missedNotes.has(key)) continue;
+        // Notes nobody will play go at the line like the bot's hits: with no bot and nobody
+        // playing, and from before a seek or while scrubbing. Otherwise reverses and stops
+        // leave them sitting around past it, or bring them back
+        const t = base + note.time;
+        if (t <= now && (unplayed || t < this.judgeFrom)) continue;
         const progress = progressOf(note);
         if (progress < 0 || progress > NOTE_PAST_LINE) continue;
         push(0, note, progress, note.size);
