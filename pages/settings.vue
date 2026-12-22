@@ -724,10 +724,8 @@ const colorSchemeOptions = computed(() =>
   waccaSymbolColors
     .filter((scheme) => {
       // filter out plus exclusive colors on Reverse
-      if (version.value < 400) {
-        if (scheme.id >= 400000) {
-          return false;
-        }
+      if (version.value <= 300 && scheme.id >= 400000) {
+        return false;
       }
       return ownsItem(scheme.id) || scheme.id === profile.value.options[4];
     })

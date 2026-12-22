@@ -200,10 +200,8 @@ const filteredItems = computed(() => {
   return categories[activeCategory.value].items.filter((item) => {
     let owned = isOwned(item);
     // hide items depending on version
-    if (version.value <= 300) {
-      if (item.id >= 400000) {
-        return false;
-      }
+    if (version.value <= 300 && item.id >= 400000) {
+      return false;
     }
     // secret items stay out of the list until the player has them
     if (item.hideUntilObtained && !owned) {
