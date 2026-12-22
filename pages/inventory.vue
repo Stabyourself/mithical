@@ -175,6 +175,7 @@ definePageMeta({
   middleware: ["auth"]
 });
 
+const profile = useState("profile");
 const version = useState("version");
 const activeCategory = ref(0);
 const localized = useLocalized();
