@@ -50,6 +50,7 @@
             <WaccaRating
               class="rate-value"
               :rating="selectedVersionData.rating"
+              :version="version"
             />
           </div>
         </div>

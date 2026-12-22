@@ -29,6 +29,7 @@
               <div class="profile-stat">
                 <span class="light">Rate</span>&nbsp;<WaccaRating
                   :rating="selectedVersionData.rating"
+                  :version="version"
                 />
               </div>
             </div>
