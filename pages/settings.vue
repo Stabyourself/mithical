@@ -1018,15 +1018,9 @@ const optionCategories = [
             },
             type: "options",
             default: 0,
-            choices: [
-              { text: { en: "None", ja: "なし" }, value: 0 },
-              { text: { en: "L/R Mirror", ja: "左右ミラー" }, value: 1 },
-              { text: { en: "U/D Mirror", ja: "上下ミラー" }, value: 2 },
-              {
-                text: { en: "U/D + L/R Mirror", ja: "上下＋左右ミラー" },
-                value: 3
-              }
-            ]
+            get choices() {
+              return getMirrorChoices();
+            }
           },
 
           {
@@ -2242,6 +2236,25 @@ function updatePreviewTop() {
   previewTop.value = `${Math.max(16, (window.innerHeight - height) / 2)}px`;
 }
 
+function getMirrorChoices() {
+  const choices = [
+    { text: { en: "None", ja: "なし" }, value: 0 },
+    { text: { en: "L/R Mirror", ja: "左右ミラー" }, value: 1 }
+  ];
+
+  if (version.value >= 400) {
+    choices.push({ 
+      text: { en: "U/D Mirror", ja: "上下ミラー" },
+      value: 2 
+    });
+    choices.push({
+      text: { en: "U/D + L/R Mirror", ja: "上下＋左右ミラー" },
+      value: 3
+    });
+  }
+
+  return choices;
+}
 onMounted(() => {
   previewResizeObserver = new ResizeObserver(updatePreviewTop);
   if (previewColumn.value) previewResizeObserver.observe(previewColumn.value);
