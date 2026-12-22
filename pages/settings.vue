@@ -722,9 +722,15 @@ const ownsItem = useOwnedItems();
 // The current one stays listed even if it's not owned so it still shows
 const colorSchemeOptions = computed(() =>
   waccaSymbolColors
-    .filter(
-      (scheme) => ownsItem(scheme.id) || scheme.id === profile.value.options[4]
-    )
+    .filter((scheme) => {
+      // filter out plus exclusive colors on Reverse
+      if (version.value < 400) {
+        if (scheme.id >= 400000) {
+          return false;
+        }
+      }
+      return ownsItem(scheme.id) || scheme.id === profile.value.options[4];
+    })
     .map((scheme) => ({
       text: {
         ja: scheme.name,
