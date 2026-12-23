@@ -88,6 +88,7 @@
 
 <script setup>
 const profile = useState("profile");
+const version = useState("version");
 
 const props = defineProps({
   title: { type: String, required: true },
@@ -101,9 +102,12 @@ const emit = defineEmits(["closeModal"]);
 const currentValue = computed(() => profile.value.options[props.optionId]);
 
 const ownedItems = computed(() => {
-  return props.items.filter((item) =>
-    profile.value.items.some((owned) => owned.item_id === item.id)
-  );
+  return props.items.filter((item) => {
+    if (version.value <= 300 && item.id >= 400000){
+      return false;
+    }
+    return profile.value.items.some((owned) => owned.item_id === item.id)
+  });
 });
 
 async function selectItem(item) {

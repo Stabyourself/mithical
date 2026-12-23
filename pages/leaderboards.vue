@@ -55,6 +55,7 @@
                 <WaccaRating
                   class="rating"
                   :rating="player.rating"
+                  :version="version"
                   :simple="i >= 10"
                 />
               </td>
@@ -162,7 +163,7 @@ function getRankDescription(username) {
 }
 
 function loadData() {
-  leaderboardsLoading.value = ref(true);
+  leaderboardsLoading.value = true;
 
   $fetch(
     `${runtimeConfig.public.apiUrl}/wacca/user/leaderboards/${version.value}`

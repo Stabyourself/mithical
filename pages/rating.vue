@@ -58,6 +58,7 @@
                       </v-icon>
                       <WaccaRating
                         :rating="sheet.rating"
+                        :version="version"
                         :divide="50"
                         :simple="true"
                         :decimals="3"

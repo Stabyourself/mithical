@@ -119,7 +119,7 @@
 </style>
 
 <script setup>
-const ratingColors = [
+const ratingColorsPlus = [
   { from: 2800, color: "rainbow4" },
   { from: 2700, color: "rainbow3" },
   { from: 2600, color: "rainbow2" },
@@ -134,11 +134,24 @@ const ratingColors = [
   { from: 0, color: "white" }
 ];
 
+const ratingColorsReverse = [
+  { from: 2500, color: "rainbow2" },
+  { from: 2200, color: "gold" },
+  { from: 1900, color: "silver" },
+  { from: 1600, color: "blue" },
+  { from: 1300, color: "purple" },
+  { from: 1000, color: "red" },
+  { from: 600, color: "yellow" },
+  { from: 300, color: "darkblue" },
+  { from: 0, color: "white" }
+];
+
 const props = defineProps({
   rating: Number,
   divide: Number,
   simple: Boolean,
-  decimals: Number
+  decimals: Number,
+  version: Number
 });
 
 const realRate = computed(() => {
@@ -150,7 +163,12 @@ const realRateFormatted = computed(() => {
 });
 
 const ratingColor = computed(() => {
-  return ratingColors.find(
+  if (props.version <= 300) {
+    return ratingColorsReverse.find(
+      (color) => realRate.value >= color.from / (props.divide ?? 1)
+    ).color;
+  }
+  return ratingColorsPlus.find(
     (color) => realRate.value >= color.from / (props.divide ?? 1)
   ).color;
 });
