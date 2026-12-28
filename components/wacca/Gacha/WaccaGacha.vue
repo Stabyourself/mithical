@@ -6,6 +6,15 @@
     <div class="polka-dots"></div>
 
     <div
+      v-if="box.id === 6"
+      class="box-image-doro"
+      :style="{
+        'background-image': `url(${box.image})`
+      }"
+    ></div>
+
+    <div
+      v-if="box.id !== 6"
       class="box-image"
       :style="{
         'background-image': `url(${box.image})`
@@ -137,6 +146,19 @@
   position: absolute;
   top: 10px;
   right: -650px;
+
+  width: 1000px;
+  height: 100%;
+
+  background-size: auto 1000px;
+  background-position: top left;
+}
+
+// Fixes spacing for doroc
+.box-image-doro {
+  position: absolute;
+  top: 10px;
+  right: -550px;
 
   width: 1000px;
   height: 100%;
