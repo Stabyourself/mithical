@@ -6,7 +6,7 @@
     <div class="polka-dots"></div>
 
     <div
-      class="box-image"
+      :class="box.id === 0 || box.id === 6 ? 'box-image-wide' : 'box-image'"
       :style="{
         'background-image': `url(${box.image})`
       }"
@@ -137,6 +137,19 @@
   position: absolute;
   top: 10px;
   right: -650px;
+
+  width: 1000px;
+  height: 100%;
+
+  background-size: auto 1000px;
+  background-position: top left;
+}
+
+// Fixes spacing for wide navs
+.box-image-wide {
+  position: absolute;
+  top: 10px;
+  right: -565px;
 
   width: 1000px;
   height: 100%;
